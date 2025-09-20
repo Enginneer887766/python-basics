@@ -6,6 +6,8 @@ import time
 
 def get_current_time():
     # TODO: Return the current system time in formatted string
+    print (datetime.now())
+    
     pass
 
 def main():
@@ -14,6 +16,8 @@ def main():
     try:
         while True:
             # Get current time and display it
+            get_current_time()
+            time.sleep(1)
             # Use time.sleep(1) to update every second
             pass
     except KeyboardInterrupt:
