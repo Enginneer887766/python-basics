@@ -9,14 +9,18 @@ def show_menu():
     print("4. Exit")
 
 def add_task(tasks):
+    task = input("Enter a task")
+    tasks.append(task)
     # TODO: Ask user for a task and append to the list
     pass
 
 def remove_task(tasks):
+    tasks.pop()
     # TODO: Show task list and allow user to remove by index
     pass
 
 def view_tasks(tasks):
+    print(tasks)
     # TODO: Display current list of tasks
     pass
 
