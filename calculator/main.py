@@ -2,21 +2,23 @@
 # Performs basic arithmetic operations based on user input
 
 def add(a, b):
-    # TODO: Return sum of a and b
-    pass
+    # Return sum of a and b
+    return a + b
 
 def subtract(a, b):
-    # TODO: Return difference of a and b
-    pass
+    # Return difference of a and b
+    return a - b
 
 def multiply(a, b):
-    # TODO: Return product of a and b
-    pass
+    # Return product of a and b
+    return a * b
 
 def divide(a, b):
-    # TODO: Return quotient of a and b
+    # Return quotient of a and b
     # Handle division by zero
-    pass
+    if b == 0:
+        return "Error: Division by zero!"
+    return a / b
 
 def main():
     print("Simple Calculator")
@@ -27,7 +29,18 @@ def main():
         operator = input("Enter operator: ")
         num2 = float(input("Enter second number: "))
 
-        # Match the operator with the correct function
+        if operator == '+':
+            result = add(num1, num2)
+        elif operator == '-':
+            result = subtract(num1, num2)
+        elif operator == '*':
+            result = multiply(num1, num2)
+        elif operator == '/':
+            result = divide(num1, num2)
+        else:
+            result = "Invalid operator!"
+
+        print("Result:", result)
 
     except ValueError:
         print("Invalid number entered.")
