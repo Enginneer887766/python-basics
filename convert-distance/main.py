@@ -3,14 +3,17 @@
 
 def km_to_m(km):
     # TODO: Convert kilometers to meters
+    return (km*1000)
     pass
 
 def m_to_cm(m):
     # TODO: Convert meters to centimeters
+    return (m*100)
     pass
 
 def cm_to_km(cm):
     # TODO: Convert centimeters to kilometers
+    return (cm/100000)
     pass
 
 def main():
@@ -24,15 +27,18 @@ def main():
 
     if choice == "1":
         km = float(input("Enter distance in kilometers: "))
+        result = km_to_m(km)
         # Call conversion function
     elif choice == "2":
         m = float(input("Enter distance in meters: "))
+        result = m_to_cm(m)
         # Call conversion function
     elif choice == "3":
         cm = float(input("Enter distance in centimeters: "))
+        result = cm_to_km(cm)
         # Call conversion function
     else:
         print("Invalid choice!")
-
+    print("Result:",result)
 if __name__ == "__main__":
     main()
